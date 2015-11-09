@@ -30,3 +30,52 @@ xlscript 的语法尽量简单，但是应当覆盖 PHPExcel 尽量多的接口�
 FILL|A1|Hello
 FILL|A2|World!
 ```
+
+#### 2. jquery.form.js
+
+项目链接：<https://github.com/EaseCloud/jquery.formdata.js>
+
+#### 3. WP Wechat
+
+#### 4. jquery.ajaxcache.js
+
+用于提高 Restful API 的网络效率，允许从客户端缓存 api 的 ajax 请求。
+
+本插件目标是大幅提升 SPA 单页网页应用的效率和体验，避免频繁的 api 请求。
+
+使用优先队列对缓存数据进行优先存储，丢弃命中率低的缓存。
+
+#### 5. jquery image processor
+
+使用 deferred 和 web worker 封装 CamanJS 以及前端图片压缩等功能。
+
+#### 6. HTTP watermark proxy
+
+提供一个自动加水印的文件代理，自动响应图片的请求，在图片上面添加水印然后响应，并管理缓存，此插件部署后可以供 Apache 或 Nginx 等自动调用。
+
+#### 7. CAD Render
+
++ AutoLISP 渲染器（编译语法分析）
+  + 渲染 SVG
+  + 渲染 3D 图
+  + 渲染 DWG 文件的导出
++ DWG Viewer 程序化（前端或者后端）渲染浏览功能
+
+#### 8. Paste.js
+
+提供前端剪贴板直接上传附件 Blob 的功能。并且提供各种语言的后端 SDK。
+
+完成后开发 WP 插件。
+
+#### 9. WEB Printer
+
+使用服务器伺服一个打印文件队列，然后通过 websocket 进行访问。
+
+开发一个硬件打印机，只要连接到互联网，就会登录该设备，然后设备主动从设备的文件队列里面处理文件的打印。
+
+提供 sdk 可以发送文件打印的请求。
+
+#### 10. VPN Web debugger
+
+可以通过 vpn 隧道，让服务器反向代理到开发的机器，实现开发机直接动态供互联网访问，直接在互联网上面调试。
+
