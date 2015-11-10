@@ -1,7 +1,7 @@
 佛山市逸云计算机科技有限公司
 -------------------------
 
-逸云科技成立于2014年3月12日，目前主营方向是计算机软件及互联网开发，以及 CAD 工业制图自动化。
+[逸云科技](http://www.easecloud.cn)成立于2014年3月12日，目前主营方向是计算机软件及互联网开发，以及 CAD 工业制图自动化。
 
 方向：WEB/HTML5/微信/Hybrid App/ERP/CAD/AutoLISP
 
@@ -36,6 +36,14 @@ FILL|A2|World!
 项目链接：<https://github.com/EaseCloud/jquery.formdata.js>
 
 #### 3. WP Wechat
+
+###### 计划添加功能
+
++ 管理员订阅调试功能（设置管理员，可以收到 $wx->report($msg)）的调试消息
++ 帮助菜单功能：添加快捷功能 @??? 等操作的指引
++ 公众号会话功能（通过 @user keyword 查找用户，@u{$id} 建立会话，@exit 关闭会话，会话建立后双方发的消息都会转发给另一方。
++ 菜单管理功能
++ 多公众号管理功能
 
 #### 4. jquery.ajaxcache.js
 
