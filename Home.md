@@ -101,7 +101,7 @@ FILL|A2|World!
 
 制作一个 C 实现的持久化布隆过滤器的 Python 集合容器
 
-#### 14. jquery.zipimg.js
+#### 14. jquery.zimg.js
 
 实现前端的图片压缩功能，关键在于要用 jquery deferred 整合，不能够阻塞主循环并且能够给出进度提示。
 
