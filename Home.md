@@ -97,6 +97,19 @@ FILL|A2|World!
 
 通过对特定网站的站内抓取，获取所有网页和资源，然后通过最长公共子串的方式提取特征，最终自动生成一套 WordPress 模板。
 
-#### 13. Bloom Filter Set
+#### 13. Bloom Filter Set（低优先级）
 
 制作一个 C 实现的持久化布隆过滤器的 Python 集合容器
+
+#### 14. jquery.zipimg.js
+
+实现前端的图片压缩功能，关键在于要用 jquery deferred 整合，不能够阻塞主循环并且能够给出进度提示。
+
+提供 jpeg 和 png 两种压缩模式，估计需要从核心压缩算法开始处理。
+
+##### Ref: 
+
+<http://stackoverflow.com/q/17590136/2544762>
+<https://gist.github.com/fish-ball/e30ca9d654cdcbebf86e>
+
+<http://stackoverflow.com/q/32751867/2544762>
